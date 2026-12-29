@@ -1,0 +1,201 @@
+{
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "about": "About Us",
+    "contact": "Contact",
+    "cta": "Request a Quote",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "language": "Language"
+  },
+  "meta": {
+    "title": "PAMIDOR — Fresh from Uzbekistan. Delivered to the World.",
+    "description": "PAMIDOR grows fresh tomatoes in its own agricultural facilities in Uzbekistan and exports to international wholesale buyers."
+  },
+  "a11y": {
+    "skipToContent": "Skip to main content"
+  },
+  "home": {
+    "meta": {
+      "title": "Fresh Tomatoes Directly From Our Farm",
+      "description": "PAMIDOR grows fresh tomatoes in its own agricultural facilities in Uzbekistan, prepared for international B2B buyers."
+    },
+    "hero": {
+      "headline": "Fresh Tomatoes. Directly From Our Farm.",
+      "subtitle": "Premium quality tomatoes grown in Uzbekistan and prepared for international markets.",
+      "exploreProducts": "Explore Products",
+      "requestQuote": "Request a Quote",
+      "imageAlt": "Illustrative placeholder representing fresh tomatoes and greenhouse production"
+    },
+    "productsSection": {
+      "title": "Our Products",
+      "viewAll": "View All Products"
+    },
+    "farmSection": {
+      "title": "From Our Farm",
+      "description": "PAMIDOR grows fresh tomatoes in its own agricultural facilities in Uzbekistan, managing every stage from cultivation to harvest.",
+      "imageAlt": "Illustrative placeholder representing PAMIDOR's farm and greenhouse operations"
+    },
+    "qualitySection": {
+      "title": "Quality Assurance",
+      "description": "Every batch passes through our internal quality control process before it is approved for export."
+    },
+    "exportSection": {
+      "title": "Export Capabilities",
+      "description": "Flexible packaging and logistics coordination for international B2B delivery."
+    },
+    "whySection": {
+      "title": "Why Choose PAMIDOR",
+      "items": [
+        {
+          "title": "Direct Farm Production",
+          "description": "Products sourced directly from PAMIDOR's own production."
+        },
+        {
+          "title": "Controlled Harvesting",
+          "description": "Harvesting is scheduled and supervised at every stage of the season."
+        },
+        {
+          "title": "Quality Inspection",
+          "description": "Every export batch follows a documented inspection process."
+        },
+        {
+          "title": "Flexible Packaging",
+          "description": "Packaging options are configurable according to buyer requirements."
+        },
+        {
+          "title": "Batch Traceability",
+          "description": "Harvest batches can be tracked through their production records."
+        },
+        {
+          "title": "B2B Export Support",
+          "description": "Our export team supports documentation and logistics coordination for international buyers."
+        }
+      ]
+    },
+    "processSection": {
+      "title": "Our Process",
+      "steps": [
+        { "label": "Cultivation", "description": "Tomatoes are grown under controlled conditions on PAMIDOR's own farm." },
+        { "label": "Harvest", "description": "Crops are picked at the right stage of ripeness for export." },
+        { "label": "Quality Control", "description": "Each batch is inspected before it is approved for packaging." },
+        { "label": "Packaging", "description": "Produce is packed according to the buyer's specifications." },
+        { "label": "Export", "description": "Shipments are prepared and documented for international delivery." },
+        { "label": "Delivery", "description": "Orders are coordinated through to their destination market." }
+      ]
+    },
+    "finalCta": {
+      "title": "Looking for a reliable tomato supplier in Uzbekistan?",
+      "button": "Request a Quote"
+    }
+  },
+  "products": {
+    "meta": {
+      "title": "Tomato Products",
+      "description": "Browse PAMIDOR's published tomato products available for international B2B export."
+    },
+    "title": "Products",
+    "viewDetails": "View Details",
+    "grade": "Grade",
+    "packaging": "Packaging",
+    "availability": "Availability",
+    "moq": "Minimum Order Quantity",
+    "requestQuote": "Request a Quote",
+    "related": "Related Products",
+    "emptyTitle": "Our catalog is being updated",
+    "emptyDescription": "Product listings are currently being prepared. Request a quote and our export team will share current availability directly.",
+    "emptyCta": "Request a Quote",
+    "availabilityValues": {
+      "inStock": "In Stock",
+      "limited": "Limited",
+      "outOfSeason": "Out of Season",
+      "comingSoon": "Coming Soon"
+    }
+  },
+  "quoteForm": {
+    "meta": {
+      "title": "Request a Quote",
+      "description": "Tell PAMIDOR's export team about your requirements and receive a commercial offer."
+    },
+    "title": "Request a Quote",
+    "description": "Tell us about your requirements and our export team will prepare a commercial offer.",
+    "step1Title": "Contact Information",
+    "step2Title": "Order Details",
+    "stepLabel": "Step {current} of {total}",
+    "fullName": "Full Name",
+    "companyName": "Company Name",
+    "country": "Country",
+    "countryPlaceholder": "Select a country",
+    "email": "Email",
+    "phone": "Phone / WhatsApp",
+    "product": "Product",
+    "productPlaceholder": "Select a product",
+    "quantity": "Required Quantity",
+    "quantityPlaceholder": "20 tons / month",
+    "destinationCity": "Destination City",
+    "destinationCityPlaceholder": "Almaty, Kazakhstan",
+    "packagingPreference": "Packaging Preference",
+    "deliveryDate": "Preferred Delivery Date",
+    "additionalRequirements": "Additional Requirements",
+    "additionalRequirementsPlaceholder": "Please describe your packaging or delivery requirements.",
+    "back": "Back",
+    "next": "Next",
+    "submit": "Submit Inquiry",
+    "submitting": "Submitting...",
+    "success": "Thank you for your inquiry. Our export team will contact you shortly.",
+    "error": "Something went wrong. Please try again.",
+    "errors": {
+      "required": "This field is required.",
+      "email": "Enter a valid email address."
+    }
+  },
+  "about": {
+    "meta": {
+      "title": "About Us",
+      "description": "PAMIDOR is an own-farm exporter of fresh tomatoes from Uzbekistan."
+    },
+    "title": "About Us",
+    "description": "PAMIDOR is an own-farm exporter of fresh tomatoes from Uzbekistan, built on direct production, quality control and long-term B2B partnerships."
+  },
+  "contact": {
+    "meta": {
+      "title": "Contact",
+      "description": "Get in touch with PAMIDOR's export team."
+    },
+    "title": "Contact",
+    "description": "Reach out to our export team for inquiries, partnerships or support."
+  },
+  "footer": {
+    "tagline": "Fresh from Uzbekistan. Delivered to the World.",
+    "description": "PAMIDOR is an own-farm exporter of fresh tomatoes from Uzbekistan, serving international wholesale buyers.",
+    "navHeading": "Navigation",
+    "contactHeading": "Contact",
+    "contactUnavailable": "Contact details are available on request.",
+    "businessHeading": "Business",
+    "business": {
+      "requestQuote": "Request a Quote",
+      "exportInquiries": "Export Inquiries",
+      "buyerInformation": "Buyer Information"
+    },
+    "nav": {
+      "home": "Home",
+      "products": "Products",
+      "about": "About Us",
+      "contact": "Contact"
+    },
+    "privacy": "Privacy Policy",
+    "terms": "Terms and Conditions",
+    "rights": "All rights reserved."
+  },
+  "legal": {
+    "privacy": {
+      "title": "Privacy Policy",
+      "pending": "Our Privacy Policy is being finalized and will be published here shortly. For questions about how your data is handled, please contact our export team."
+    },
+    "terms": {
+      "title": "Terms and Conditions",
+      "pending": "Our Terms and Conditions are being finalized and will be published here shortly. For questions, please contact our export team."
+    }
+  }
+}

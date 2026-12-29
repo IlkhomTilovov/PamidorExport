@@ -1,0 +1,201 @@
+{
+  "nav": {
+    "home": "Bosh sahifa",
+    "products": "Mahsulotlar",
+    "about": "Biz haqimizda",
+    "contact": "Aloqa",
+    "cta": "Narx so'rash",
+    "openMenu": "Menyuni ochish",
+    "closeMenu": "Menyuni yopish",
+    "language": "Til"
+  },
+  "meta": {
+    "title": "PAMIDOR — O'zbekistondan yangi. Dunyoga yetkazib beriladi.",
+    "description": "PAMIDOR O'zbekistondagi o'z qishloq xo'jaligi obyektlarida yangi pomidorlar yetishtiradi va xalqaro ulgurji xaridorlarga eksport qiladi."
+  },
+  "a11y": {
+    "skipToContent": "Asosiy kontentga o'tish"
+  },
+  "home": {
+    "meta": {
+      "title": "To'g'ridan-to'g'ri fermamizdan yangi pomidorlar",
+      "description": "PAMIDOR O'zbekistondagi o'z obyektlarida xalqaro B2B xaridorlar uchun yangi pomidorlar yetishtiradi."
+    },
+    "hero": {
+      "headline": "Yangi pomidorlar. To'g'ridan-to'g'ri fermamizdan.",
+      "subtitle": "O'zbekistonda yetishtirilgan va xalqaro bozorlar uchun tayyorlangan yuqori sifatli pomidorlar.",
+      "exploreProducts": "Mahsulotlarni ko'rish",
+      "requestQuote": "Narx so'rash",
+      "imageAlt": "Yangi pomidorlar va issiqxona ishlab chiqarishini ifodalovchi illyustrativ bo'sh joy tasviri"
+    },
+    "productsSection": {
+      "title": "Bizning mahsulotlarimiz",
+      "viewAll": "Barcha mahsulotlarni ko'rish"
+    },
+    "farmSection": {
+      "title": "Bizning fermamizdan",
+      "description": "PAMIDOR O'zbekistondagi o'z qishloq xo'jaligi obyektlarida yangi pomidorlar yetishtiradi va yetishtirishdan hosil yig'ishgacha bo'lgan barcha bosqichlarni boshqaradi.",
+      "imageAlt": "PAMIDOR fermasi va issiqxonalarini ifodalovchi illyustrativ bo'sh joy tasviri"
+    },
+    "qualitySection": {
+      "title": "Sifat nazorati",
+      "description": "Har bir partiya eksportga ruxsat berilishidan oldin ichki sifat nazoratidan o'tadi."
+    },
+    "exportSection": {
+      "title": "Eksport imkoniyatlari",
+      "description": "Xalqaro B2B yetkazib berish uchun moslashuvchan qadoqlash va logistika."
+    },
+    "whySection": {
+      "title": "Nega PAMIDOR?",
+      "items": [
+        {
+          "title": "To'g'ridan-to'g'ri ferma ishlab chiqarishi",
+          "description": "Mahsulotlar to'g'ridan-to'g'ri PAMIDOR'ning o'z ishlab chiqarishidan yetkaziladi."
+        },
+        {
+          "title": "Nazorat qilinadigan hosil yig'ish",
+          "description": "Hosil yig'ish mavsumning har bir bosqichida rejalashtiriladi va nazorat qilinadi."
+        },
+        {
+          "title": "Sifat tekshiruvi",
+          "description": "Har bir eksport partiyasi hujjatlashtirilgan tekshirish jarayonidan o'tadi."
+        },
+        {
+          "title": "Moslashuvchan qadoqlash",
+          "description": "Qadoqlash variantlari xaridor talablariga moslashtiriladi."
+        },
+        {
+          "title": "Partiyalarni kuzatish imkoniyati",
+          "description": "Hosil partiyalarini ishlab chiqarish yozuvlari orqali kuzatish mumkin."
+        },
+        {
+          "title": "B2B eksport uchun qo'llab-quvvatlash",
+          "description": "Eksport jamoamiz xalqaro xaridorlar uchun hujjatlashtirish va logistikani muvofiqlashtirishda yordam beradi."
+        }
+      ]
+    },
+    "processSection": {
+      "title": "Bizning jarayonimiz",
+      "steps": [
+        { "label": "Yetishtirish", "description": "Pomidorlar PAMIDOR'ning o'z fermasida nazorat qilinadigan sharoitlarda yetishtiriladi." },
+        { "label": "Hosil yig'ish", "description": "Hosil eksport uchun to'g'ri pishish bosqichida yig'ib olinadi." },
+        { "label": "Sifat nazorati", "description": "Har bir partiya qadoqlashga ruxsat berilishidan oldin tekshiriladi." },
+        { "label": "Qadoqlash", "description": "Mahsulot xaridorning talablariga muvofiq qadoqlanadi." },
+        { "label": "Eksport", "description": "Yuklar xalqaro yetkazib berish uchun tayyorlanadi va hujjatlashtiriladi." },
+        { "label": "Yetkazib berish", "description": "Buyurtmalar maqsadli bozorga yetkazib berilguncha muvofiqlashtiriladi." }
+      ]
+    },
+    "finalCta": {
+      "title": "O'zbekistondan ishonchli pomidor yetkazib beruvchi qidiryapsizmi?",
+      "button": "Narx so'rash"
+    }
+  },
+  "products": {
+    "meta": {
+      "title": "Pomidor mahsulotlari",
+      "description": "PAMIDOR'ning xalqaro B2B eksport uchun e'lon qilingan pomidor mahsulotlarini ko'rib chiqing."
+    },
+    "title": "Mahsulotlar",
+    "viewDetails": "Batafsil",
+    "grade": "Nav",
+    "packaging": "Qadoqlash",
+    "availability": "Mavjudligi",
+    "moq": "Minimal buyurtma hajmi",
+    "requestQuote": "Narx so'rash",
+    "related": "O'xshash mahsulotlar",
+    "emptyTitle": "Katalog yangilanmoqda",
+    "emptyDescription": "Mahsulotlar ro'yxati hozirda tayyorlanmoqda. Narx so'rovini yuboring, eksport jamoamiz joriy mavjudlik haqida to'g'ridan-to'g'ri xabar beradi.",
+    "emptyCta": "Narx so'rash",
+    "availabilityValues": {
+      "inStock": "Mavjud",
+      "limited": "Cheklangan",
+      "outOfSeason": "Mavsumdan tashqari",
+      "comingSoon": "Tez orada"
+    }
+  },
+  "quoteForm": {
+    "meta": {
+      "title": "Narx so'rash",
+      "description": "PAMIDOR eksport jamoasiga talablaringizni bildiring va tijorat taklifini oling."
+    },
+    "title": "Narx so'rash",
+    "description": "Talablaringiz haqida ma'lumot bering, eksport jamoamiz tijorat taklifini tayyorlaydi.",
+    "step1Title": "Kontakt ma'lumotlari",
+    "step2Title": "Buyurtma tafsilotlari",
+    "stepLabel": "{total} dan {current}-qadam",
+    "fullName": "To'liq ism",
+    "companyName": "Kompaniya nomi",
+    "country": "Mamlakat",
+    "countryPlaceholder": "Mamlakatni tanlang",
+    "email": "Email",
+    "phone": "Telefon / WhatsApp",
+    "product": "Mahsulot",
+    "productPlaceholder": "Mahsulotni tanlang",
+    "quantity": "Talab qilinadigan miqdor",
+    "quantityPlaceholder": "20 tonna / oy",
+    "destinationCity": "Yetkazib berish shahri",
+    "destinationCityPlaceholder": "Almati, Qozog'iston",
+    "packagingPreference": "Qadoqlash bo'yicha afzalliklar",
+    "deliveryDate": "Istalgan yetkazib berish sanasi",
+    "additionalRequirements": "Qo'shimcha talablar",
+    "additionalRequirementsPlaceholder": "Qadoqlash yoki yetkazib berish talablaringizni tasvirlab bering.",
+    "back": "Orqaga",
+    "next": "Keyingisi",
+    "submit": "So'rovni yuborish",
+    "submitting": "Yuborilmoqda...",
+    "success": "Rahmat. So'rovingiz qabul qilindi, eksport jamoamiz tez orada siz bilan bog'lanadi.",
+    "error": "Xatolik yuz berdi. Iltimos, qayta urinib ko'ring.",
+    "errors": {
+      "required": "Bu maydon majburiy.",
+      "email": "To'g'ri email manzilini kiriting."
+    }
+  },
+  "about": {
+    "meta": {
+      "title": "Biz haqimizda",
+      "description": "PAMIDOR — O'zbekistondan yangi pomidorlarni eksport qiluvchi o'z fermasiga ega kompaniya."
+    },
+    "title": "Biz haqimizda",
+    "description": "PAMIDOR — O'zbekistondan yangi pomidorlarni eksport qiluvchi o'z fermasiga ega kompaniya, to'g'ridan-to'g'ri ishlab chiqarish, sifat nazorati va uzoq muddatli B2B hamkorlik asosida qurilgan."
+  },
+  "contact": {
+    "meta": {
+      "title": "Aloqa",
+      "description": "PAMIDOR eksport jamoasi bilan bog'laning."
+    },
+    "title": "Aloqa",
+    "description": "So'rovlar, hamkorlik yoki yordam uchun eksport jamoamiz bilan bog'laning."
+  },
+  "footer": {
+    "tagline": "O'zbekistondan yangi. Dunyoga yetkazib beriladi.",
+    "description": "PAMIDOR — xalqaro ulgurji xaridorlarga xizmat ko'rsatuvchi, o'z fermasiga ega O'zbekiston pomidor eksportchisi.",
+    "navHeading": "Navigatsiya",
+    "contactHeading": "Aloqa",
+    "contactUnavailable": "Kontakt ma'lumotlari so'rov bo'yicha taqdim etiladi.",
+    "businessHeading": "Biznes",
+    "business": {
+      "requestQuote": "Narx so'rash",
+      "exportInquiries": "Eksport so'rovlari",
+      "buyerInformation": "Xaridorlar uchun ma'lumot"
+    },
+    "nav": {
+      "home": "Bosh sahifa",
+      "products": "Mahsulotlar",
+      "about": "Biz haqimizda",
+      "contact": "Aloqa"
+    },
+    "privacy": "Maxfiylik siyosati",
+    "terms": "Foydalanish shartlari",
+    "rights": "Barcha huquqlar himoyalangan."
+  },
+  "legal": {
+    "privacy": {
+      "title": "Maxfiylik siyosati",
+      "pending": "Maxfiylik siyosatimiz tayyorlanmoqda va tez orada shu yerda e'lon qilinadi. Ma'lumotlar qanday ishlanishi haqida savollar bo'lsa, eksport jamoamiz bilan bog'laning."
+    },
+    "terms": {
+      "title": "Foydalanish shartlari",
+      "pending": "Foydalanish shartlarimiz tayyorlanmoqda va tez orada shu yerda e'lon qilinadi. Savollar bo'lsa, eksport jamoamiz bilan bog'laning."
+    }
+  }
+}
